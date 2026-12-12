@@ -1,0 +1,42 @@
+{
+  "name": "logix-ops-triage",
+  "versions": [
+    {
+      "version": 1,
+      "digest": "sha256:417e8368e80dc27a",
+      "bundle_path": "release/bundles/v1.yaml",
+      "model": "logix-mini",
+      "commit_message": "v1 baseline production",
+      "created_at": "2026-12-12T15:30:20+00:00",
+      "langfuse_version": 1
+    },
+    {
+      "version": 2,
+      "digest": "sha256:5683f3acf3485a18",
+      "bundle_path": "release/bundles/v2.yaml",
+      "model": "logix-mini",
+      "commit_message": "v2: thêm luật escalate (khách VIP, hàng giá trị cao, khiếu nại lặp lại), định nghĩa P1/P2/P3 và một ví dụ; field yếu nhất ở v1 là escalate (75%)",
+      "created_at": "2026-12-12T16:27:34+00:00",
+      "langfuse_version": 2
+    }
+  ],
+  "labels": {
+    "production": 2
+  },
+  "label_history": [
+    {
+      "label": "production",
+      "from": null,
+      "to": 1,
+      "at": "2026-12-12T15:30:21+00:00",
+      "reason": "bootstrap"
+    },
+    {
+      "label": "production",
+      "from": 1,
+      "to": 2,
+      "at": "2026-12-12T16:27:45+00:00",
+      "reason": "promoted by rel-efc76e4ef7"
+    }
+  ]
+}
