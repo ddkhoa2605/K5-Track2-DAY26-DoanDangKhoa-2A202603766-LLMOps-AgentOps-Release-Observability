@@ -1,0 +1,13 @@
+baseline  v2 sha256:5683f3acf3485a18
+  n=20 (chấm 20, coverage 100.0%) | score 88.3% [cat 95.0%, pri 90.0%, esc 80.0%] | json_valid 95.0% | tool_err 0.0% | p95 1142 ms | cost/item $0.000086
+candidate v3-hotfix.yaml sha256:717da3962e0512ce
+  n=20 (chấm 20, coverage 100.0%) | score 83.3% [cat 90.0%, pri 85.0%, esc 75.0%] | json_valid 95.0% | tool_err 0.0% | p95 1140 ms | cost/item $0.000086
+
+GATE (gate-v1): FAIL
+  [OK ] json_valid_rate          0.9500 >= 0.95
+  [OK ] tool_error_rate          0.0000 <= 0.05
+  [X  ] score_drop               0.0500 <= 0.02
+  [OK ] p95_latency_ratio        0.9981 <= 1.3
+  [OK ] cost_ratio               1.0000 <= 2.0
+  - score_drop: 0.0500 không thỏa <= 0.02
+exit=1

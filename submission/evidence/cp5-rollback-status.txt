@@ -1,0 +1,18 @@
+[2026-12-12T16:58:43Z] bắt đầu rollback
+$ python src/run.py rollback --to-version 2 --reason "Hotfix v3 làm score tụt 88.3% xuống 83.3% (temperature 1.0), quay về v2" --ticket INC-2613
+Đã rollback: production -> v2 (release rel-9a205fae2e)
+exit=0
+[2026-12-12T16:58:45Z] xong rollback; mất 2.14 giây
+
+$ python src/run.py status
+production -> v2 sha256:5683f3acf3485a18 (release/bundles/v2.yaml)
+  v1 sha256:417e8368e80dc27a logix-mini release/bundles/v1.yaml | v1 baseline production
+  v2 sha256:5683f3acf3485a18 logix-mini release/bundles/v2.yaml | v2: thêm luật escalate (khách VIP, hàng giá trị cao, khiếu nại lặp lại), định nghĩa P1/P2/P3 và một ví dụ; field yếu nhất ở v1 là escalate (75%) <- production
+  v3 sha256:717da3962e0512ce logix-mini release/bundles/v3-hotfix.yaml | Câu trả lời tự nhiên, bớt máy móc cho đội CSKH
+
+Audit gần nhất:
+  2026-12-12T16:27:34+00:00 rel-099976ac5b INCONCLUSIVE paused             v2 -> production v1
+  2026-12-12T16:27:46+00:00 rel-efc76e4ef7 PASS         promoted           v2 -> production v2
+  2026-12-12T16:58:19+00:00 rel-3608c7d339 FAIL         blocked            v3 -> production v2
+  2026-12-12T16:58:31+00:00 rel-9a7f0118fb FAIL         override-promoted  v3 -> production v3
+  2026-12-12T16:58:45+00:00 rel-9a205fae2e ROLLBACK     rolled-back        v2 -> production v2

@@ -1,0 +1,6 @@
+[2026-12-12T16:58:32Z] quan sát production sau override
+$ python src/run.py eval --label production
+v3-hotfix.yaml [sha256:717da3962e0512ce] dataset ds-a78ab13815
+  n=20 (chấm 20, coverage 100.0%) | score 83.3% [cat 90.0%, pri 85.0%, esc 75.0%] | json_valid 95.0% | tool_err 0.0% | p95 1140 ms | cost/item $0.000086
+  report: D:\Project\VinUni\track2\day26\K5-Track2-DAY26-DoanDangKhoa-2A202603766-LLMOps-AgentOps-Release-Observability\submission\reports\eval-v3-hotfix-717da396.json
+exit=0
